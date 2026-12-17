@@ -10,12 +10,12 @@ class Wax < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Daio-io/wax/releases/download/v0.13.1-alpha.1/wax-0.13.1-alpha.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e84cdd6287ac31c1ed95eaba3b6e21c79ab8c3cb0d22a798cfb5cd40707b2703"
+      url "https://github.com/Daio-io/wax/releases/download/v0.14.0-alpha.1/wax-0.14.0-alpha.1-aarch64-apple-darwin.tar.gz"
+      sha256 "69ece77daf9b9c33f9c6f107fab8901aaa3530faf66d9792ae8bb6b04496a352"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Daio-io/wax/releases/download/v0.13.1-alpha.1/wax-0.13.1-alpha.1-x86_64-apple-darwin.tar.gz"
-      sha256 "994bb486d5483689c537400ca8ed3614d1fecd096f38bcc84a586c03a808b2fa"
+      url "https://github.com/Daio-io/wax/releases/download/v0.14.0-alpha.1/wax-0.14.0-alpha.1-x86_64-apple-darwin.tar.gz"
+      sha256 "b0434985e2a7ce3dc658b174cb9aa3e54fe8d0aeabcede3ab3da370c900151b5"
     end
   end
 
